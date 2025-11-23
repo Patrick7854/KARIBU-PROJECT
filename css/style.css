@@ -1,0 +1,37 @@
+/* 
+heading level 1 in index page */
+   h1.yello{text-align:center;
+    background-color: blueviolet;
+    font-weight: bold;
+    font-style: arial;
+    font-size: 40px;
+    color:whitesmoke
+    
+
+   } 
+/* heading level 2 in index page */
+
+h2{
+    color:blueviolet
+}
+/* heading leve 2 produce procurement */
+.gold{
+    color:blueviolet
+}
+p.blue{
+    color:blue
+}
+/* heading level 1 business page */
+.Maize{
+    color:blueviolet
+}
+/* paragraph on business page */
+p.be{
+    color:dodgerblue
+}
+/* heading level 1 business rules page */
+h1.blue{
+    color:blue
+}
+ 
+    
